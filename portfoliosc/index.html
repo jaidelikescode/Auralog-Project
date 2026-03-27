@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Auralog | Hear your feelings.</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+ 
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-overlay"></div>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#hero" class="brand">
+        <img src="auralogo.svg" alt="Auralog logo" class="brand-logo" width="500" height="500" />
+        <span class="brand-name">Auralog</span>
+      </a>
+
+      <nav class="desktop-nav">
+        <a href="#problem">Problem</a>
+        <a href="#solution">Solution</a>
+        <a href="#features">Features</a>
+        <a href="#screens">Screens</a>
+        <a href="#reflection">Reflection</a>
+      </nav>
+
+      <button class="menu-toggle" aria-label="Open menu">☰</button>
+    </div>
+
+    <nav class="mobile-nav">
+      <a href="#problem">Problem</a>
+      <a href="#solution">Solution</a>
+      <a href="#features">Features</a>
+      <a href="#screens">Screens</a>
+      <a href="#reflection">Reflection</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="eyebrow">UX/UI Case Study</span>
+          <h1>Hear your feelings.</h1>
+          <p class="hero-subtitle">
+            Auralog is a music-based emotional journaling app that turns listening
+            into self-reflection.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#screens" class="btn btn-primary">View Screens</a>
+            <a href="#problem" class="btn btn-secondary">Read Case Study</a>
+          </div>
+        </div>
+
+        <div class="hero-card reveal">
+          <div class="mockup-stack">
+            <img src="Home.svg" alt="Auralog home screen" class="mockup mockup-front" />
+            <img src="Favorites.svg" alt="Auralog favorites screen" class="mockup mockup-back" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROBLEM -->
+    <section id="problem" class="section">
+      <div class="container narrow reveal">
+        <span class="section-label">Problem</span>
+        <h2>Music is emotional, but most platforms only track behavior.</h2>
+        <p>
+          Music is one of the most emotional parts of our daily lives, but there
+          isn’t a space where we can actually reflect on what it means to us.
+        </p>
+        <p>
+          Most platforms focus on what you listen to but not <strong> <em>WHY</em> </strong> you’re listening
+          to it. We replay songs when we’re sad, excited, nostalgic, or
+          overwhelmed, but those moments usually pass without being captured or
+          truly understood within our subconscious.
+        </p>
+      </div>
+    </section>
+
+    <!-- INSIGHT -->
+    <section class="section">
+      <div class="container insight-card reveal">
+        <span class="section-label">Insight</span>
+        <h2>People don’t just listen to music... they use it to understand themselves.</h2>
+        <p>
+          A single song can hold a memory, a feeling, or an entire phase of
+          someone’s life. Without a way to track those emotional connections,
+          that meaning can disappear as quickly as it comes.
+        </p>
+      </div>
+    </section>
+
+    <!-- SOLUTION -->
+    <section id="solution" class="section">
+      <div class="container two-col">
+        <div class="reveal">
+          <span class="section-label">Solution</span>
+          <h2>Auralog transforms music into a tool for self-reflection.</h2>
+        </div>
+
+        <div class="reveal">
+          <p>
+            By combining mood tracking, journaling, and personalized playlists,
+            Auralog helps users understand the emotional patterns behind their
+            listening habits.
+          </p>
+          <p>
+            Instead of just playing music, users can engage with it and capture
+            thoughts, revisit memories, and build a deeper connection to
+            what they're not just hearing, but <strong> <em> LISTENING </em> </strong> to.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-label">Core Features</span>
+          <h2>Designed to feel personal, soft, and emotionally intuitive.</h2>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card reveal">
+            <h3>Mood-Based Playlists</h3>
+            <p>Discover playlists that match or shift your current emotional state.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <h3>Music Journaling</h3>
+            <p>Write or record reflections tied to specific songs and moments.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <h3>Emotional Tagging</h3>
+            <p>Track your feelings over time with simple, intuitive mood labels.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <h3>Favorites as a Memory Archive</h3>
+            <p>Save meaningful songs and entries to revisit later.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- USER FLOW -->
+    <section class="section">
+      <div class="container reveal">
+        <span class="section-label">User Flow</span>
+        <h2>Simple enough to feel natural, meaningful enough to feel worth returning to.</h2>
+
+        <div class="flow-wrap">
+          <div class="flow-step">Select a mood</div>
+          <div class="flow-arrow">→</div>
+          <div class="flow-step">Reflect through writing or audio</div>
+          <div class="flow-arrow">→</div>
+          <div class="flow-step">Save your entry</div>
+          <div class="flow-arrow">→</div>
+          <div class="flow-step">Discover a soundtrack</div>
+          <div class="flow-arrow">→</div>
+          <div class="flow-step">Revisit anytime</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREENS -->
+    <section id="screens" class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-label">Key Screens</span>
+          <h2>Auralog turns emotional listening into an experience you can see, save, and return to.</h2>
+        </div>
+
+        <div class="screen-row reveal">
+          <div class="screen-copy">
+            <h3>Home</h3>
+            <p>Explore moods and discover personalized soundtracks.</p>
+          </div>
+          <div class="screen-image">
+            <img src="Home.svg" alt="Auralog Home screen" />
+          </div>
+        </div>
+
+        <div class="screen-row screen-row-reverse reveal">
+          <div class="screen-copy">
+            <h3>Favorites</h3>
+            <p>Revisit saved songs, playlists, and emotional moments.</p>
+          </div>
+          <div class="screen-image">
+            <img src="Favorites.svg" alt="Auralog Favorites screen" />
+          </div>
+        </div>
+
+        <div class="screen-row reveal">
+          <div class="screen-copy">
+            <h3>Custom Profiles</h3>
+            <p>View your reflections as a time capsule of music and emotion.</p>
+          </div>
+          <div class="screen-image">
+            <img src="Profile.svg" alt="Auralog Custom Profiles screen" />
+          </div>
+        </div>
+
+        <div class="screen-row screen-row-reverse reveal">
+          <div class="screen-copy">
+            <h3>New Post</h3>
+            <p>Capture thoughts, record audio, and connect your feelings to music in real time.</p>
+          </div>
+          <div class="screen-image screen-placeholder">
+            <img src="Entry.svg" alt="Auralog New Post screen" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DESIGN DECISIONS -->
+    <section class="section">
+      <div class="container narrow reveal">
+        <span class="section-label">Design Decisions</span>
+        <h2>Emotion first. Clarity always.</h2>
+        <p>
+          Auralog was designed to feel personal, calm, and emotionally intuitive
+          rather than overwhelming or overly technical.
+        </p>
+        <p>
+          Emotion tags make feelings visible and easy to recognize at a glance.
+          Card-based layouts create a sense of organized memory, allowing users
+          to revisit past moments in a way that feels natural and familiar.
+        </p>
+        <p>
+          The overall experience prioritizes simplicity so users can focus on
+          reflection without distraction.
+        </p>
+      </div>
+    </section>
+
+    <!-- REFLECTION -->
+    <section id="reflection" class="section">
+      <div class="container reflection-card reveal">
+        <span class="section-label">Reflection</span>
+        <h2>What I learned</h2>
+        <p>
+          This project helped me think beyond visual design and focus more on
+          emotional user experience.
+        </p>
+        <p>
+          I learned how important it is to design with intention. Every feature
+          should serve a purpose, not just exist for aesthetics.
+        </p>
+        <p>
+          If I were to continue developing Auralog, I would explore deeper
+          personalization, stronger interaction design, and ways to create
+          shared emotional experiences between users.
+        </p>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section">
+      <div class="container narrow reveal">
+        <span class="section-label">About Me</span>
+        <h2>I’m interested in storytelling, music, and building digital experiences that help people better understand themselves.</h2>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p> &copy; 2026 Auralog | Designed & Coded by Jaelin Taylor</p>
+      <a href="#hero" class="back-to-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
